@@ -1,0 +1,84 @@
+.home-page{
+    background-image: url("portfolio\ 2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.hero-section{
+  text-align: center;
+  color: white;
+}
+
+.hero h1{
+    font-size: 60px;
+}
+
+button{
+    background-color: peru;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: black;
+    transition: 0.3s;
+}
+
+.about-page{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.about-section{
+    text-align: center;
+    color: brown;
+}
+
+.about h1{
+    font-size: 60px;
+}
+
+.about-section img{
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#skills {
+  padding: 50px;
+  text-align: center;
+}
+
+.skill-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.skill-box {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-weight: bold;
+}
+
+.skill-box:hover{
+    background-color: brown;
+}
+
